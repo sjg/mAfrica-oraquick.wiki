@@ -14,6 +14,11 @@ Type these Commands
 
 Electron Application should now be running and the server will output within the terminal 
 
+## Run the Server Only
+To run the server only for testing then run: 
+
+`` node ora_quick.js ``
+
 ## Build and Sign App
 Mac Application
 * ``electron-packager . "OraQuick" --platform=darwin --arch=x64 --app-bundle-id="com.stevenjamesgray.oraquick" --app-version="1.0.0" --build-version="1.0.1" --overwrite --osx-sign ``
