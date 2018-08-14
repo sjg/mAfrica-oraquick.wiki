@@ -21,7 +21,7 @@ To run the server only for testing then run:
 
 ## Build and Sign App
 Mac Application
-* ``electron-packager . "OraQuick" --platform=darwin --arch=x64 --app-bundle-id="com.stevenjamesgray.oraquick" --app-version="1.0.0" --build-version="1.0.1" --overwrite --osx-sign ``
+* ``electron-packager . "OraQuick" --platform=darwin --arch=x64 --app-bundle-id="com.stevenjamesgray.oraquick" --app-version="1.0.3" --build-version="1.0.3" icon=/Users/sjg/git/mAfrica-oraquick/assets/img/icon.icns --out=dist-binaries/mac/.  --overwrite --ignore=dist-binaries --osx-sign``
 
 Windows Application
 * ``electron-packager . "OraQuick" --arch=x64 --overwrite ``
